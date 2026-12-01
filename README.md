@@ -24,51 +24,37 @@ their images.
 
 ## Selected Projects
 
-### Optical Design of a FACED Confocal Microscope
+### Adaptive Optics for Bessel-Focus Two-Photon Microscopy
 
-*Ongoing · Zemax OpticStudio, MATLAB, Autodesk Inventor*
+*First author · Optics Express (2025)*
 
-I designed the excitation and detection paths of a high-speed confocal
-microscope for voltage imaging. I optimized the relay optics to keep the
-beam stable at the objective pupil during scanning, then translated
-the optical layout into a mechanical assembly. My Zemax ray-tracing
-model and an independent MATLAB model both predicted a focal spot
-spacing of 0.76 µm.
+I developed an adaptive optics method tailored to the annular pupil of a
+Bessel beam. Using a spatial light modulator and annular Zernike modes,
+we corrected aberrations and improved two-photon fluorescence images
+in zebrafish and the living mouse brain.
 
-### Parallel Aberration Measurement for Widefield Microscopy
+[Paper](https://doi.org/10.1364/OE.541033)
 
-*First-author research · Adaptive optics, fluorescence microscopy, MATLAB*
+### NeAT: Neural Fields for Adaptive Two-Photon Microscopy
 
-Optical aberrations can vary across a single image. I developed PFAM
-to measure them at 125 locations in the field of view simultaneously.
-I also integrated structured illumination to extend the method to
-brain slices and the living mouse cortex.
+*Co-author · Nature Methods (2026)*
+
+I co-designed and performed experiments to evaluate NeAT, a method that
+uses neural fields to estimate optical aberrations from two-photon images.
+We demonstrated that correcting these aberrations improved imaging of
+neuronal structures and activity in the living mouse brain.
+
+[Paper](https://doi.org/10.1038/s41592-026-03053-6)
+
+### PFAM: Parallel Aberration Measurement for Widefield Microscopy
+
+*First author · bioRxiv preprint (2025)*
+
+I developed PFAM to measure how aberrations vary across a microscope’s
+field of view. We measured aberrations at 125 locations simultaneously
+and used structured illumination to extend the method to brain slices
+and the living mouse cortex.
 
 [Preprint](https://doi.org/10.1101/2025.10.11.681535) · [Code](https://github.com/hyeonggeonkim/PFAM)
 
-### Computational Aberration Correction from a Single Image
-
-*Computational imaging · Fourier optics, neural representations*
-
-This project estimates both the underlying image and the optical blur
-from a single aberrated image. A coordinate-based neural network
-represents the object, while 12 Zernike coefficients describe the
-pupil aberration in the image formation model.
-
-[Code and notebook](https://github.com/hyeonggeonkim/Computational-aberration-correction-using-physics-integrated-neural-representation)
-
-### Compact Silicon Waveguide Taper Design
-
-*Silicon photonics · Lumerical EME, particle swarm optimization*
-
-I compared linear, exponential, and sinusoidal tapers for coupling a
-10 µm silicon waveguide to a 0.5 µm waveguide. The optimized 15 µm
-sinusoidal taper reached approximately 97% simulated transmission
-at a wavelength of 1.55 µm.
-
-[Design and simulation results](https://github.com/hyeonggeonkim/FDTD_waveguide_taper_design)
-
-## Selected Publication
-
-**Modal focal adaptive optics for Bessel-focus two-photon fluorescence microscopy**  
-H. Kim et al. · Optics Express 33, 680–693 (2025)
+[View all publications on Google Scholar](https://scholar.google.com/citations?user=pzHeV64AAAAJ&hl=en)
