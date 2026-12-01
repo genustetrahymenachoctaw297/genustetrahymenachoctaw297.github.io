@@ -1,5 +1,7 @@
 # Ed (Hyeonggeon) Kim
 
+[Bio](/) · [Research](/Research.html) · [Projects](/Projects.html) · [Experience](/Experience.html)
+
 **Optical Systems & Computational Imaging**
 
 I’m a PhD candidate in Applied Science & Technology at UC Berkeley,
