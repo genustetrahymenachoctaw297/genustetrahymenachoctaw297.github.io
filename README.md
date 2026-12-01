@@ -22,7 +22,7 @@ their images.
 - B.S. in Bio and Brain Engineering, February 2022  
   Minor in Electrical Engineering · *Summa cum laude*
 
-## Selected Projects
+## Selected Research
 
 ### Adaptive Optics for Bessel-Focus Two-Photon Microscopy
 
