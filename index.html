@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NewSuperPaperBros - Super Paper Mario PC Port with 4K and 120 FPS</title>
+<meta name="description" content="Download NewSuperPaperBros, a native PC port of Super Paper Mario (Wii) built with static recompilation. Enjoy 4K, cinematic widescreen, 120 fps, HQ music, HD textures, and gamepad support on Windows. Bring your own disc.">
+<meta name="keywords" content="NewSuperPaperBros, Super Paper Mario PC port, static recompilation, Wii emulation alternative, Super Paper Mario 4K, Super Paper Mario 120fps, HD textures, widescreen, gamepad support, Windows game download">
+<meta name="author" content="NewSuperPaperBros">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#1b1035">
+<link rel="canonical" href="https://github.com/genustetrahymenachoctaw297/NewSuperPaperBros/releases">
+<meta property="og:type" content="website">
+<meta property="og:title" content="NewSuperPaperBros - Super Paper Mario PC Port with 4K and 120 FPS">
+<meta property="og:description" content="Native PC port of Super Paper Mario (Wii) by static recompilation: 4K, cinematic widescreen, 120 fps, HQ music, HD textures, gamepad and pointer support. Bring your own disc.">
+<meta property="og:url" content="https://github.com/genustetrahymenachoctaw297/NewSuperPaperBros/releases">
+<meta property="og:site_name" content="NewSuperPaperBros">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="NewSuperPaperBros - Super Paper Mario PC Port with 4K and 120 FPS">
+<meta name="twitter:description" content="Native PC port of Super Paper Mario (Wii) by static recompilation. 4K, widescreen, 120 fps, HD textures, gamepad and pointer support. Bring your own disc.">
+<style>
+  :root {
+    --bg: #f5f3fb;
+    --card: #ffffff;
+    --ink: #1f1b2e;
+    --muted: #554e6b;
+    --line: #e3ddf2;
+    --accent: #6d28d9;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+  h1, h2, h3 { line-height: 1.25; letter-spacing: -0.01em; }
+  h1 { font-size: 2rem; margin: 0 0 16px; }
+  h2 { font-size: 1.45rem; margin: 0 0 14px; }
+  h3 { font-size: 1.1rem; margin: 22px 0 8px; }
+  p { margin: 0 0 16px; color: var(--muted); }
+  ul, ol { margin: 0 0 16px; padding-left: 22px; color: var(--muted); }
+  li { margin-bottom: 10px; }
+  strong { color: var(--ink); }
+  a { color: var(--accent); }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 28px 20px 64px; }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 26px;
+    margin-bottom: 24px;
+    box-shadow: 0 8px 24px rgba(31, 27, 46, 0.06);
+  }
+  .hero { text-align: center; padding: 34px 24px; }
+  .hero p { font-size: 1.05rem; }
+  .badge {
+    display: inline-block;
+    padding: 16px 34px;
+    border-radius: 12px;
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 1.08rem;
+    text-decoration: none;
+    background: linear-gradient(135deg, #6d28d9 0%, #db2777 50%, #f59e0b 100%);
+    box-shadow: 0 10px 22px rgba(109, 40, 217, 0.28);
+    margin: 10px 0 4px;
+  }
+  .badge:hover { filter: brightness(1.06); }
+  .badge.secondary {
+    background: linear-gradient(135deg, #0f766e 0%, #2563eb 100%);
+    box-shadow: 0 10px 22px rgba(37, 99, 235, 0.26);
+  }
+  .note {
+    background: #fdf6e8;
+    border: 1px solid #f0dcb4;
+    border-radius: 12px;
+    padding: 14px 18px;
+    margin: 18px 0 0;
+  }
+  .note p { margin: 0; color: #6b4d12; }
+  .tagline { font-size: 1.1rem; color: var(--muted); margin-bottom: 22px; }
+  .list-clean { list-style: none; padding-left: 0; }
+  .list-clean li { padding-left: 30px; position: relative; }
+  .list-clean li::before {
+    content: "✔";
+    position: absolute;
+    left: 0;
+    color: #16a34a;
+    font-weight: 700;
+  }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .tile {
+    background: #faf8ff;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 16px 18px;
+  }
+  .tile h3 { margin-top: 0; }
+  .tile p { margin: 0; font-size: 0.96rem; }
+  footer { text-align: center; color: #8b849e; font-size: 0.9rem; padding-top: 8px; }
+  @media (max-width: 640px) {
+    body { font-size: 16px; }
+    h1 { font-size: 1.65rem; }
+    .card { padding: 20px; }
+    .grid { grid-template-columns: 1fr; }
+    .badge { display: block; padding: 16px 18px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="card hero">
+    <h1>📄 NewSuperPaperBros - Play Super Paper Mario in 4K</h1>
+    <p class="tagline">A native Windows port built from the original game code, with widescreen, high frame rates and HD textures.</p>
+    <a class="badge" href="https://github.com/genustetrahymenachoctaw297/NewSuperPaperBros/releases">Visit this link to download the application</a>
+    <p style="margin-top:14px; font-size:0.92rem;">Free download page • Windows • No installer required</p>
+    <div class="note">
+      <p><strong>Bring your own disc.</strong> This project does not include game files. You need your own copy of Super Paper Mario for the Wii to play.</p>
+    </div>
+  </header>
+
+  <section class="card">
+    <h2>🎮 What Is NewSuperPaperBros?</h2>
+    <p>NewSuperPaperBros is a native PC port of Super Paper Mario, the beloved Wii platformer. Instead of running inside an emulator, the game code has been translated into a normal Windows program through a process called static recompilation. In plain terms: the game is rebuilt to run directly on your computer, which makes it smoother, sharper, and much easier to set up than traditional emulation.</p>
+    <p>You get the full adventure — the flipping between 2D and 3D, the puzzles, the characters, the story — running at modern display quality. There is nothing to configure, no emulator settings to learn, and no plugins to hunt down. You download it, point it at your own game disc, and press play.</p>
+    <p>Whether you played the original years ago or you are discovering it for the first time, this port gives you the cleanest way to experience it on a modern monitor or TV.</p>
+  </section>
+
+  <section class="card">
+    <h2>✨ What Makes This Port Special</h2>
+    <div class="grid">
+      <div class="tile">
+        <h3>4K Resolution</h3>
+        <p>Render the game at up to 4K, far beyond the original Wii output, for crisp edges and readable text on large screens.</p>
+      </div>
+      <div class="tile">
+        <h3>Cinematic Widescreen</h3>
+        <p>A proper widescreen presentation that fills a modern 16:9 display without stretching or black bars on the sides.</p>
+      </div>
+      <div class="tile">
+        <h3>120 Frames Per Second</h3>
+        <p>Smooth, high refresh rate gameplay on supported monitors, making movement and timing feel more responsive.</p>
+      </div>
+      <div class="tile">
+        <h3>HD Texture Pack</h3>
+        <p>Redrawn, higher-detail artwork that replaces the original low resolution textures throughout the game.</p>
+      </div>
+      <div class="tile">
+        <h3>High Quality Music</h3>
+        <p>Upgraded audio tracks so the soundtrack sounds fuller and clearer than the original disc version.</p>
+      </div>
+      <div class="tile">
+        <h3>Gamepad &amp; Pointer</h3>
+        <p>Plug in a USB or Bluetooth controller and use pointer controls with your mouse for the sections that need them.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>🖥️ What You Need Before You Start</h2>
+    <p>You do not need any programming knowledge, but you do need a few basics in place. Check these before downloading so everything goes smoothly:</p>
+    <ul class="list-clean">
+      <li><strong>A Windows computer.</strong> Windows 10 or Windows 11, 64-bit version.</li>
+      <li><strong>A reasonably modern processor.</strong> A quad-core CPU from the last several years is comfortable.</li>
+      <li><strong>8 GB of memory or more.</strong> 16 GB gives you extra breathing room.</li>
+      <li><strong>A graphics card with current drivers.</strong> Any dedicated GPU from the last few years works well.</li>
+      <li><strong>About 15 GB of free disk space</strong> for the application, textures and audio.</li>
+      <li><strong>Your own copy of Super Paper Mario for the Wii</strong>, plus a way to read the disc if you own a physical version.</li>
+      <li><strong>A controller (optional but recommended).</strong> An Xbox controller, DualSense, DualShock or Switch Pro controller connects easily.</li>
+    </ul>
+    <p>If your computer can play modern indie games comfortably, it will handle this port without trouble.</p>
+  </section>
+
+  <section class="card">
+    <h2>🚀 Getting Started: Download and Run</h2>
+    <p>Everything you need is on the official releases page. The whole process takes a few minutes.</p>
+    <ol>
+      <li><strong>Open the download page.</strong> Click the button below to go to the NewSuperPaperBros releases page in your browser.</li>
+      <li><strong>Choose the newest release.</strong> Releases are listed with the most recent at the top. Pick the latest Windows release from the list.</li>
+      <li><strong>Download the release file.</strong> Save it somewhere you will remember, such as your Downloads folder or a dedicated games folder on your drive.</li>
+      <li><strong>Unpack the download.</strong> If the file you received is a compressed archive, right-click it in File Explorer and choose Extract All, then select a destination folder. Keep everything in one folder — the game expects its files to stay together.</li>
+      <li><strong>Run the application.</strong> Open the extracted folder and double-click the NewSuperPaperBros program file. If Windows shows a blue SmartScreen notice because the program is unrecognised, click More info and then Run anyway.</li>
+      <li><strong>Point it at your game disc.</strong> On first launch, the app asks for your own copy of the game. Follow the on-screen prompt and select your disc image or inserted disc. This step only happens once.</li>
+      <li><strong>Set your display options.</strong> Open the video settings and choose your resolution, widescreen mode and frame rate. On a 120 Hz monitor, select 120 fps for the smoothest result.</li>
+      <li><strong>Plug in your controller and play.</strong> Connect your gamepad, confirm it is detected, and start a new file.</li>
+    </ol>
+    <p style="text-align:center; margin-top:22px;">
+      <a class="badge secondary" href="https://github.com/genustetrahymenachoctaw297/NewSuperPaperBros/releases">Visit this link to download the application</a>
+    </p>
+    <div class="note">
+      <p><strong>Keep your folder tidy.</strong> Do not move the program file out of its folder on its own. The game looks for its textures, music and configuration files in the same place, and separating them will stop it from starting.</p>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>🎯 Controller and Pointer Setup</h2>
+    <p>The original game used a Wii Remote with a pointer. This port recreates that with a normal controller plus your mouse, so nothing extra is required.</p>
+    <ul>
+      <li>Connect your controller by USB cable or pair it over Bluetooth in Windows settings.</li>
+      <li>Open the controls screen in the app and press a button on your controller so it is recognised.</li>
+      <li>Move your mouse to control the on-screen pointer during pointer sections. Holding the pointer steady is all that is needed.</li>
+      <li>Bind the confirm, cancel, jump and flip actions to the buttons you find most comfortable. There is no wrong layout.</li>
+      <li>Keyboard play is also available if you prefer it or do not own a controller.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>🛠️ Troubleshooting Common Hiccups</h2>
+    <h3>The game will not start</h3>
+    <p>Make sure the entire extracted folder is intact and that you did not move the program file on its own. Also confirm your graphics card drivers are up to date — outdated drivers are the single most common cause of launch failures.</p>
+    <h3>It starts but the screen is black</h3>
+    <p>Try switching the display mode in the video settings between fullscreen and windowed. On laptops with two graphics chips, set Windows to use the more powerful graphics processor for this program.</p>
+    <h3>The frame rate feels low</h3>
+    <p>Lower the resolution one step, or set the frame rate to 60 fps instead of 120. Close background applications such as browsers with many tabs open, which can compete for graphics resources.</p>
+    <h3>My controller is not detected</h3>
+    <p>Unplug and reconnect the controller, then reopen the controls screen. For Bluetooth controllers, remove the device in Windows settings and pair it again.</p>
+    <h3>The game asks for game files</h3>
+    <p>This is expected. The app never ships with game content. You must supply your own copy of Super Paper Mario for the Wii, as noted at the top of this page.</p>
+    <h3>Windows says the app is unsafe</h3>
+    <p>This is a generic SmartScreen message shown for new software that has not yet built a download reputation. Choose More info, then Run anyway. Only download from the official releases page linked on this page.</p>
+  </section>
+
+  <section class="card">
+    <h2>❓ Questions People Ask</h2>
+    <h3>Is this the same as using an emulator?</h3>
+    <p>No. An emulator imitates the Wii hardware while the game runs. This port converts the game into a normal Windows program, so it runs directly on your PC with less overhead and cleaner high resolution output.</p>
+    <h3>Do I need to own the original game?</h3>
+    <p>Yes. Bring your own disc. The downloads contain only the port itself, never the game content.</p>
+    <h3>Does it work on a laptop?</h3>
+    <p>Yes, provided the laptop has a reasonably modern graphics chip and updated drivers. Lower the resolution and frame rate if performance is uneven.</p>
+    <h3>Is there a Mac or Linux version?</h3>
+    <p>The releases page focuses on Windows. Check the page for any additional builds that may have been published.</p>
+    <h3>How do I get updates?</h3>
+    <p>Return to the releases page and download the newest release. Replace your old folder and keep your configuration and save files if the release notes tell you to preserve them.</p>
+    <h3>Where do I report a problem?</h3>
+    <p>Use the Issues tab of the repository. Describe what happened, what you expected, and which release you installed — that makes it far easier to help.</p>
+  </section>
+
+  <section class="card">
+    <h2>📥 Download NewSuperPaperBros</h2>
+    <p>Ready to play? Head to the official releases page to download the application. Pick the newest Windows release, extract it, run it, and point it at your own game disc.</p>
+    <p style="text-align:center; margin-top:22px;">
+      <a class="badge" href="https://github.com/genustetrahymenachoctaw297/NewSuperPaperBros/releases">Visit this link to download the application</a>
+    </p>
+  </section>
+
+  <footer>
+    <p>NewSuperPaperBros is a fan-made recompilation project and is not affiliated with or endorsed by Nintendo. Super Paper Mario and all related properties belong to their respective owners. You must own the original game to use this software.</p>
+  </footer>
+
+</div>
+</body>
+</html>
