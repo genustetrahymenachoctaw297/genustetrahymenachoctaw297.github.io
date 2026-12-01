@@ -23,37 +23,34 @@ and develop algorithms to measure and correct the optical aberrations. I develop
 
 ## Selected Research
 
-### Adaptive Optics for Bessel-Focus Two-Photon Microscopy
-
-*First author · Optics Express (2025)*
-
-I developed an adaptive optics method tailored to the annular pupil of a
-Bessel beam. Using a spatial light modulator and annular Zernike modes,
-we corrected aberrations and improved two-photon fluorescence images
-in zebrafish and the living mouse brain.
-
-[Paper](https://doi.org/10.1364/OE.541033)
-
-### NeAT: Neural Fields for Adaptive Two-Photon Microscopy
-
-*Co-author · Nature Methods (2026)*
-
-I co-designed and performed experiments to evaluate NeAT, a method that
-uses neural fields to estimate optical aberrations from two-photon images.
-We demonstrated that correcting these aberrations improved imaging of
-neuronal structures and activity in the living mouse brain.
-
-[Paper](https://doi.org/10.1038/s41592-026-03053-6)
-
-### PFAM: Parallel Aberration Measurement for Widefield Microscopy
-
-*First author · bioRxiv preprint (2025)*
-
-I developed PFAM to measure how aberrations vary across a microscope’s
-field of view. We measured aberrations at 125 locations simultaneously
-and used structured illumination to extend the method to brain slices
-and the living mouse cortex.
-
-[Preprint](https://doi.org/10.1101/2025.10.11.681535) · [Code](https://github.com/hyeonggeonkim/PFAM)
+<table>
+  <tr>
+    <td width="130" align="center">
+      <img src="./thumbnail_bessel2P.png" width="115" alt="Bessel-focus two-photon microscopy">
+    </td>
+    <td>
+      <strong><a href="/Research.html#bessel">Adaptive Optics for Bessel-Focus Two-Photon Microscopy</a></strong><br>
+      First author · <em>Optics Express</em> (2025) · <a href="https://doi.org/10.1364/OE.541033">Paper</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="130" align="center">
+      <img src="./neat_thubnail.png" width="115" alt="NeAT aberration correction">
+    </td>
+    <td>
+      <strong><a href="/Research.html#neat">NeAT: Neural Fields for Adaptive Two-Photon Microscopy</a></strong><br>
+      Co-author · <em>Nature Methods</em> (2026) · <a href="https://doi.org/10.1038/s41592-026-03053-6">Paper</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="130" align="center">
+      <img src="./pfam_thumbnail.png" width="115" alt="PFAM widefield aberration measurement">
+    </td>
+    <td>
+      <strong><a href="/Research.html#pfam">PFAM: Parallel Aberration Measurement for Widefield Microscopy</a></strong><br>
+      First author · <em>bioRxiv</em> preprint (2025) · <a href="https://doi.org/10.1101/2025.10.11.681535">Preprint</a> · <a href="https://github.com/hyeonggeonkim/PFAM">Code</a>
+    </td>
+  </tr>
+</table>
 
 [View all publications on Google Scholar](https://scholar.google.com/citations?user=pzHeV64AAAAJ&hl=en)
