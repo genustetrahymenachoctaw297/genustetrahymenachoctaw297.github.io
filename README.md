@@ -23,34 +23,29 @@ and develop algorithms to measure and correct the optical aberrations. I develop
 
 ## Selected Research
 
-<table>
-  <tr>
-    <td width="130" align="center">
-      <img src="./thumbnail_bessel2P.png" width="115" alt="Bessel-focus two-photon microscopy">
-    </td>
-    <td>
-      <strong><a href="/Research.html#bessel">Adaptive Optics for Bessel-Focus Two-Photon Microscopy</a></strong><br>
-      First author · <em>Optics Express</em> (2025) · <a href="https://doi.org/10.1364/OE.541033">Paper</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="130" align="center">
-      <img src="./neat_thubnail.png" width="115" alt="NeAT aberration correction">
-    </td>
-    <td>
-      <strong><a href="/Research.html#neat">NeAT: Neural Fields for Adaptive Two-Photon Microscopy</a></strong><br>
-      Co-author · <em>Nature Methods</em> (2026) · <a href="https://doi.org/10.1038/s41592-026-03053-6">Paper</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="130" align="center">
-      <img src="./pfam_thumbnail.png" width="115" alt="PFAM widefield aberration measurement">
-    </td>
-    <td>
-      <strong><a href="/Research.html#pfam">PFAM: Parallel Aberration Measurement for Widefield Microscopy</a></strong><br>
-      First author · <em>bioRxiv</em> preprint (2025) · <a href="https://doi.org/10.1101/2025.10.11.681535">Preprint</a> · <a href="https://github.com/hyeonggeonkim/PFAM">Code</a>
-    </td>
-  </tr>
-</table>
+<div style="display: grid; grid-template-columns: min(20%, 96px) 1fr; align-items: center; gap: 24px 20px; margin: 24px 0;">
+
+  <img src="./neat_thubnail.png" width="96" alt="NeAT aberration correction">
+  <div>
+    <strong><a href="/Research.html#neat">NeAT: Neural Fields for Adaptive Two-Photon Microscopy</a></strong><br>
+    <em>Nature Methods</em> · April 2026<br>
+    Co-author · <a href="https://doi.org/10.1038/s41592-026-03053-6">Paper</a>
+  </div>
+
+  <img src="./pfam_thumbnail.png" width="96" alt="PFAM widefield aberration map">
+  <div>
+    <strong><a href="/Research.html#pfam">PFAM: Parallel Aberration Measurement for Widefield Microscopy</a></strong><br>
+    <em>bioRxiv</em> preprint · October 2025<br>
+    First author · <a href="https://doi.org/10.1101/2025.10.11.681535">Preprint</a> · <a href="https://github.com/hyeonggeonkim/PFAM">Code</a>
+  </div>
+
+  <img src="./thumbnail_bessel2P.png" width="96" alt="Bessel-focus two-photon microscopy">
+  <div>
+    <strong><a href="/Research.html#bessel">Adaptive Optics for Bessel-Focus Two-Photon Microscopy</a></strong><br>
+    <em>Optics Express</em> · January 2025<br>
+    First author · <a href="https://doi.org/10.1364/OE.541033">Paper</a>
+  </div>
+
+</div>
 
 [View all publications on Google Scholar](https://scholar.google.com/citations?user=pzHeV64AAAAJ&hl=en)
