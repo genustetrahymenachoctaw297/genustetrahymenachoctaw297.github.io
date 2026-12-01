@@ -6,7 +6,7 @@
 
 I’m a PhD candidate in Applied Science & Technology at UC Berkeley,
 where I work in Prof. Na Ji’s lab. I design and build optical microscopes
-and develop algorithms to measure and correct the optical aberrations. I developed adaptive optics systems for widefield and two-photon microscopy and am now building a high-speed confocal microscope that uses a FACED scanning module for voltage imaging.
+and develop algorithms to measure and correct optical aberrations. I developed adaptive optics systems for widefield and two-photon microscopy and am now building a high-speed confocal microscope that uses a FACED scanning module for voltage imaging.
 
 ## Education
 
