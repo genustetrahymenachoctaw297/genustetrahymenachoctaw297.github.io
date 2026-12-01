@@ -9,6 +9,19 @@ where I work in Prof. Na Ji’s lab. I design and build optical microscopes
 and develop algorithms to measure and correct the aberrations that blur
 their images.
 
+## Education
+
+**University of California, Berkeley**
+
+- Ph.D. Candidate in Applied Science & Technology, expected Fall 2027  
+  Advisor: Prof. Na Ji
+- M.S. in Applied Science & Technology, August 2025
+
+**Korea Advanced Institute of Science and Technology (KAIST)**
+
+- B.S. in Bio and Brain Engineering, February 2022  
+  Minor in Electrical Engineering · *Summa cum laude*
+
 ## Selected Projects
 
 ### Optical Design of a FACED Confocal Microscope
